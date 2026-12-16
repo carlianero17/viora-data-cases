@@ -37,5 +37,3 @@ Ocupação do dia, check-ins/check-outs, faturamento do dia e do mês, valores p
 ## SQL que reproduz os indicadores
 Ver `schema-e-consultas.sql`: schema relacional do modelo e consultas de ocupação por data, ADR, RevPAR, receita por canal e pendências por reserva.
 
-## Texto curto para LinkedIn/currículo
-Viora Stay — modelei o domínio de dados e as regras de um sistema de gestão hoteleira para pequenos meios de hospedagem: 8 entidades relacionadas, prevenção de overbooking por intervalo de estadia, precificação sazonal e indicadores de ocupação e receita. Protótipo de validação da Viora.

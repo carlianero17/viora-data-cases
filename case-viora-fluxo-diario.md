@@ -32,5 +32,3 @@ erDiagram
 ## SQL que reproduz os indicadores
 Ver `schema-e-consultas.sql`: schema relacional e consultas de saldo mensal, variação mês a mês, saldo acumulado diário e score de saúde.
 
-## Texto curto para LinkedIn/currículo
-Viora Fluxo Diário — desenhei modelo de dados, KPIs e alertas de fluxo de caixa para MEI: saldo mensal com variação, série diária com saldo acumulado, score de saúde financeira explicável e alertas deduplicados de vencimento e saldo baixo. Protótipo de validação da Viora.
